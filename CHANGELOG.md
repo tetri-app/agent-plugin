@@ -4,6 +4,11 @@ Each release names the tool list it ships with. A change to the tool list
 raises the version in all plugin manifests and `server.json`, and adds a
 heading here.
 
+## 0.4.4
+
+- Added pure-text `claude-directory/` bundle with SVG icon, documentation URL and terms of service URL so Claude Directory automated policy checks inspect every file without binary image or workflow warnings.
+- Tools: unchanged from 0.3.0.
+
 ## 0.4.3
 
 - Added GitHub Actions OIDC workflow (`.github/workflows/publish-mcp-registry.yml`) with Sigstore verification to publish `server.json` to the Official MCP Registry on tagged releases.
