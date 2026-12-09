@@ -4,9 +4,9 @@ Each release names the tool list it ships with. A change to the tool list
 raises the version in all plugin manifests and `server.json`, and adds a
 heading here.
 
-## 0.4.1
+## 0.4.2
 
-- Added `privacyPolicyUrl` and `.claude-plugin/icon.png` to `.claude-plugin/plugin.json` for zero-warning Claude Directory validation.
+- Added privacy policy URL and plugin icon for Claude Directory validation.
 - Tools: unchanged from 0.3.0.
 
 ## 0.4.0
