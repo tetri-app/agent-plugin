@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "tetri": {
+      "url": "https://api.tetri.app/mcp"
+    }
+  }
+}

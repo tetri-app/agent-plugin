@@ -1,8 +1,21 @@
 # Changelog
 
 Each release names the tool list it ships with. A change to the tool list
-raises the version in `.claude-plugin/plugin.json` and
-`.codex-plugin/plugin.json` and adds a heading here.
+raises the version in all plugin manifests and `server.json`, and adds a
+heading here.
+
+## 0.4.0
+
+- Added multi-harness marketplace support across all major agent ecosystems:
+  - Portable Agent Plugins 1.0.0 manifest (`plugin.json` with `extensions["com.openai"]`).
+  - Google Antigravity manifest (`.antigravity-plugin/plugin.json`) and `mcp_config.json`.
+  - Cursor Marketplace manifest (`.cursor-plugin/plugin.json`).
+  - Gemini CLI extension manifest (`gemini-extension.json` with `httpUrl` and `dynamic_discovery` OAuth).
+  - GitHub Copilot CLI / VS Code marketplace manifest (`.github/plugin/marketplace.json`).
+  - Official MCP Registry `server.json` with PNG `icons`.
+- Fixed OpenAI `interface.shortDescription` length to comply with the 30-character limit (`"Balances, spending, budgets"`).
+- Made plugin descriptions and `README.md` client-agnostic across Claude Code, Cowork, claude.ai, Codex, ChatGPT, Antigravity, Cursor, Gemini CLI and GitHub Copilot.
+- Tools: unchanged from 0.3.0.
 
 ## 0.3.0
 

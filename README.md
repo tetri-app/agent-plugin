@@ -1,26 +1,24 @@
 <p align="center"><img src="assets/logo.png" width="96" height="96" alt="Tetri"></p>
 
-# Tetri for Claude Code and Codex
+# Tetri Agent Plugin
 
-This plugin connects your Tetri workspace to Claude Code and Codex through the
-Tetri MCP server at `https://api.tetri.app/mcp`. It adds one skill with the
-workflows for recording transactions and retries. The agent can read wallets, balances,
-transactions, budgets, goals, recurring transactions, reports and imports. It
-can record a transaction after you confirm it.
+This plugin connects your Tetri workspace to AI coding and desktop agents
+through the Tetri MCP server at `https://api.tetri.app/mcp`. It ships one
+shared skill (`skills/tetri/SKILL.md`) with the workflows for recording,
+categorizing, correcting and deleting transactions safely. The agent can read
+wallets, balances, transactions, budgets, goals, recurring transactions,
+reports and imports, and makes every write only after you confirm it.
 
-You sign in to Tetri in the browser. The plugin holds no token and asks for
-none.
+You sign in to Tetri in the browser via OAuth 2.1 (PKCE + Dynamic Client
+Registration). The plugin holds no token and asks for none.
 
-Programmatic access is a Pro feature. You can allow the connection earlier. It
+Programmatic access is a Pro feature. You can allow the connection earlier; it
 starts working once the workspace has Pro.
 
 ## Claude Code
 
 ```bash
 claude plugin marketplace add tetri-app/agent-plugin
-```
-
-```bash
 claude plugin install tetri@tetri
 ```
 
@@ -29,17 +27,11 @@ browser opens the Tetri page "Connect an app to Tetri". Sign in, choose the
 workspace, check the access and click Allow. Claude Code keeps the access in
 the system credential store and renews it by itself.
 
-## Codex
+## OpenAI Codex
 
 ```bash
 codex plugin marketplace add tetri-app/agent-plugin
-```
-
-```bash
 codex plugin add tetri@tetri
-```
-
-```bash
 codex mcp login tetri
 ```
 
@@ -49,6 +41,38 @@ to get the address and open it yourself.
 Codex asks before each tool call when `default_tools_approval_mode` is
 `prompt`. Set a per-tool `approval_mode` of `prompt` for `create_transaction`,
 `update_transaction` and `delete_transaction` so every write needs your yes.
+
+## Google Antigravity
+
+```bash
+agy plugin install https://github.com/tetri-app/agent-plugin
+```
+
+Once installed, Antigravity enables the plugin and prompts you to sign in to
+Tetri in the browser when its MCP server connects. Works across Antigravity
+App, Antigravity CLI, Antigravity IDE and Remote Agents.
+
+## Cursor
+
+Install from the Cursor Marketplace (or load this repository as a local
+plugin), then enable `tetri` in **Settings → Tools & MCP** to complete the
+browser OAuth sign-in.
+
+## Gemini CLI
+
+```bash
+gemini extensions install https://github.com/tetri-app/agent-plugin
+```
+
+Gemini CLI discovers the OAuth 2.1 configuration automatically from
+`https://api.tetri.app/mcp` and prompts you to sign in in the browser.
+
+## GitHub Copilot CLI
+
+```bash
+copilot plugin marketplace add tetri-app/agent-plugin
+copilot plugin install tetri@tetri
+```
 
 ## Access
 
@@ -64,8 +88,7 @@ access at once.
 
 A client that cannot sign in through a browser can use an MCP key instead.
 Create the key in Tetri settings, under API & MCP. Tetri then shows the
-commands for Claude Code and Codex, with the environment variable
-`TETRI_API_TOKEN` in place of the token.
+commands with the environment variable `TETRI_API_TOKEN` in place of the token.
 
 The skill also works on its own. Copy `skills/tetri` into `.agents/skills` of a
 repository or into `$HOME/.agents/skills`, and into `.claude/skills` for Claude
@@ -80,15 +103,14 @@ records anything.
 
 ## Versions
 
-| Client      | Tested version |
-| ----------- | -------------- |
-| Claude Code | 2.1.289        |
-| Codex       | 0.160.0        |
+All plugin manifests (`plugin.json`, `.antigravity-plugin/plugin.json`,
+`.claude-plugin/plugin.json`, `.codex-plugin/plugin.json`,
+`.cursor-plugin/plugin.json`, `gemini-extension.json`, and `server.json`) carry
+the same SemVer number. Users get an update only when the number changes.
+[CHANGELOG.md](CHANGELOG.md) lists each change.
 
-The plugin version is in `.claude-plugin/plugin.json` and
-`.codex-plugin/plugin.json`. Both files carry the same number. Users get an
-update only when the number changes. [CHANGELOG.md](CHANGELOG.md) lists each
-change.
+The official MCP Registry entry is `server.json`. Publishing it is an owner
+step: `mcp-publisher login github`, then `mcp-publisher publish`.
 
 ## License
 

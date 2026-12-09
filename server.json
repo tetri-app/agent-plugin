@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tetri-app/tetri",
+  "title": "Tetri",
+  "description": "Read wallets, balances, budgets and reports in Tetri, and record transactions you confirm.",
+  "websiteUrl": "https://tetri.app/features/mcp",
+  "icons": [
+    {
+      "src": "https://tetri.app/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    },
+    {
+      "src": "https://tetri.app/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/tetri-app/agent-plugin",
+    "source": "github"
+  },
+  "version": "0.4.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.tetri.app/mcp"
+    }
+  ]
+}

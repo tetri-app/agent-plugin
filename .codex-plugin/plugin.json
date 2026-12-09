@@ -1,19 +1,19 @@
 {
   "name": "tetri",
-  "version": "0.3.0",
-  "description": "Ask about your Tetri wallets, balances, transactions, budgets, goals and reports, and record, categorize, correct or delete transactions after you confirm them, from Codex.",
+  "version": "0.4.0",
+  "description": "Ask about your Tetri wallets, balances, transactions, budgets, goals and reports, and record, categorize, correct or delete transactions after you confirm them.",
   "author": {
     "name": "Tetri",
     "url": "https://tetri.app"
   },
-  "homepage": "https://tetri.app",
+  "homepage": "https://tetri.app/features/mcp",
   "keywords": ["tetri", "finance", "transactions", "budget", "mcp"],
   "skills": "./skills/",
   "mcpServers": "./mcp.json",
   "interface": {
     "displayName": "Tetri",
-    "shortDescription": "Your Tetri finances: balances, spending, budgets",
-    "longDescription": "Connects Codex to your Tetri workspace. Ask about balances, spending by category, budgets, goals, recurring payments and monthly reports, describe a purchase in plain words, or have uncategorized transactions sorted, and Codex makes each change after you confirm. You sign in to Tetri in the browser; the plugin stores no token.",
+    "shortDescription": "Balances, spending, budgets",
+    "longDescription": "Connects your agent to your Tetri workspace. Ask about balances, spending by category, budgets, goals, recurring payments and monthly reports, describe a purchase in plain words, or have uncategorized transactions sorted, and every change waits for your confirmation. You sign in to Tetri in the browser; the plugin stores no token.",
     "developerName": "Tetri",
     "category": "Productivity",
     "capabilities": ["Interactive", "Write"],

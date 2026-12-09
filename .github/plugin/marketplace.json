@@ -1,0 +1,15 @@
+{
+  "name": "tetri",
+  "description": "Tetri plugin for GitHub Copilot and VS Code.",
+  "owner": {
+    "name": "Tetri",
+    "url": "https://tetri.app"
+  },
+  "plugins": [
+    {
+      "name": "tetri",
+      "description": "Read your Tetri wallets, transactions, budgets and reports, and record transactions you confirm.",
+      "source": "./"
+    }
+  ]
+}

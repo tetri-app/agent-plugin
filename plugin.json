@@ -1,0 +1,37 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tetri",
+  "version": "0.4.0",
+  "description": "Ask about your Tetri wallets, balances, transactions, budgets, goals and reports, and record, categorize, correct or delete transactions after you confirm them.",
+  "author": {
+    "name": "Tetri",
+    "url": "https://tetri.app"
+  },
+  "homepage": "https://tetri.app/features/mcp",
+  "repository": "https://github.com/tetri-app/agent-plugin",
+  "license": "Apache-2.0",
+  "keywords": ["tetri", "finance", "transactions", "budget", "mcp"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Tetri",
+        "shortDescription": "Balances, spending, budgets",
+        "longDescription": "Connects your agent to your Tetri workspace. Ask about balances, spending by category, budgets, goals, recurring payments and monthly reports, describe a purchase in plain words, or have uncategorized transactions sorted, and every change waits for your confirmation. You sign in to Tetri in the browser; the plugin stores no token.",
+        "developerName": "Tetri",
+        "category": "Productivity",
+        "capabilities": ["Interactive", "Write"],
+        "websiteURL": "https://tetri.app",
+        "privacyPolicyURL": "https://tetri.app/privacy",
+        "termsOfServiceURL": "https://tetri.app/terms",
+        "defaultPrompt": [
+          "What is my balance in each wallet?",
+          "How did my spending this month compare with last month?",
+          "Record 12.50 for lunch today, paid from my card"
+        ],
+        "brandColor": "#1A1A1A",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

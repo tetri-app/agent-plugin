@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "tetri",
+  "displayName": "Tetri",
+  "version": "0.4.0",
+  "description": "Ask about your Tetri wallets, balances, transactions, budgets, goals and reports, and record or edit transactions you confirm.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "What is my balance in each wallet?",
+    "How did my spending this month compare with last month?",
+    "Record 12.50 for lunch today, paid from my card"
+  ],
+  "author": {
+    "name": "Tetri",
+    "url": "https://tetri.app"
+  },
+  "homepage": "https://tetri.app/features/mcp",
+  "repository": "https://github.com/tetri-app/agent-plugin",
+  "license": "Apache-2.0",
+  "keywords": ["tetri", "finance", "transactions", "budget", "mcp"]
+}
