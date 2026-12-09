@@ -1,6 +1,6 @@
 {
   "name": "tetri",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Ask about your Tetri wallets, balances, transactions, budgets, goals and reports, and record, categorize, correct or delete transactions after you confirm them.",
   "author": {
     "name": "Tetri",

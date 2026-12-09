@@ -1,12 +1,14 @@
 {
   "name": "tetri",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Ask about your Tetri wallets, balances, transactions, budgets, goals and reports, and record, categorize, correct or delete transactions after you confirm them.",
   "author": {
     "name": "Tetri",
     "url": "https://tetri.app"
   },
   "homepage": "https://tetri.app/features/mcp",
+  "privacyPolicyUrl": "https://tetri.app/privacy",
+  "icon": "./.claude-plugin/icon.png",
   "keywords": ["tetri", "finance", "transactions", "budget", "mcp"],
   "repository": "https://github.com/tetri-app/agent-plugin",
   "license": "Apache-2.0"
