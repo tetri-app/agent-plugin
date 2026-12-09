@@ -4,6 +4,11 @@ Each release names the tool list it ships with. A change to the tool list
 raises the version in all plugin manifests and `server.json`, and adds a
 heading here.
 
+## 0.4.3
+
+- Added GitHub Actions OIDC workflow (`.github/workflows/publish-mcp-registry.yml`) with Sigstore verification to publish `server.json` to the Official MCP Registry on tagged releases.
+- Tools: unchanged from 0.3.0.
+
 ## 0.4.2
 
 - Added privacy policy URL and plugin icon for Claude Directory validation.

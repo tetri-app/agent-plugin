@@ -109,8 +109,9 @@ All plugin manifests (`plugin.json`, `.antigravity-plugin/plugin.json`,
 the same SemVer number. Users get an update only when the number changes.
 [CHANGELOG.md](CHANGELOG.md) lists each change.
 
-The official MCP Registry entry is `server.json`. Publishing it is an owner
-step: `mcp-publisher login github`, then `mcp-publisher publish`.
+The official MCP Registry entry is `server.json`. Pushing a `v*` tag to
+`tetri-app/agent-plugin` publishes it automatically through GitHub Actions OIDC
+(`.github/workflows/publish-mcp-registry.yml`).
 
 ## License
 

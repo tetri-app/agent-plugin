@@ -1,7 +1,7 @@
 {
   "$schema": "https://raw.githubusercontent.com/google-gemini/gemini-cli/main/packages/cli/schemas/gemini-extension.json",
   "name": "tetri",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "description": "Ask about your Tetri wallets, balances, transactions, budgets, goals and reports, and record or edit transactions you confirm.",
   "mcpServers": {
     "tetri": {
