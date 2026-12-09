@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/logo.png" width="96" height="96" alt="Tetri"></p>
 
+[![mcptry](https://mcptry.com/badge/io.github.tetri-app/tetri)](https://mcptry.com/servers/io.github.tetri-app/tetri)
+
 # Tetri Agent Plugin
 
 This plugin connects your Tetri workspace to AI coding and desktop agents
