@@ -4,6 +4,8 @@
 
 # Tetri Agent Plugin
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-tetri-app-agent-plugin-22302a44/badge.svg)](https://www.tensorblock.co/mcp/servers/github-tetri-app-agent-plugin-22302a44)
+
 This plugin connects your Tetri workspace to AI coding and desktop agents
 through the Tetri MCP server at `https://api.tetri.app/mcp`. It ships one
 shared skill (`skills/tetri/SKILL.md`) with the workflows for recording,
